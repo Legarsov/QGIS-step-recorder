@@ -4,7 +4,7 @@
 
 Press record, do your task normally, and the plugin writes numbered, human-readable instructions with an annotated screenshot for each action. Edit them, then export a ready-to-share tutorial.
 
-> Status: first public release (experimental). Feedback and bug reports are very welcome - see [Contributing](#contributing).
+> Status: stable release. Feedback and bug reports are very welcome - see [Contributing](#contributing).
 
 <!-- Add screenshots here, e.g. ![panel](docs/panel.png) -->
 
@@ -22,7 +22,7 @@ Press record, do your task normally, and the plugin writes numbered, human-reada
 
 ## Install
 
-**From the QGIS Plugin Repository** (once approved): *Plugins ▸ Manage and Install Plugins*, search for **Step Recorder**. The plugin is flagged *experimental*, so enable *Show also experimental plugins* in the **Settings** tab.
+**From the QGIS Plugin Repository**: *Plugins ▸ Manage and Install Plugins*, search for **Step Recorder**.
 
 **From a ZIP**: download `step_recorder.zip` from the [Releases](../../releases) page, then *Plugins ▸ Manage and Install Plugins ▸ Install from ZIP*.
 

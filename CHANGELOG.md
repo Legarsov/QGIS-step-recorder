@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.4
+- First stable release: promoted from experimental (`experimental=False`). No functional changes since 1.1.3.
+
 ## 1.1.3
 - Qt6 compatibility (plugin repository checker): every Qt enum is now scoped (`Qt.Orientation.Vertical`, `QDialogButtonBox.StandardButton.Ok`, ...) via `compat.py`; `exec_` replaced by a Qt5/Qt6-safe helper; `log.py` no longer uses `Qgis.Warning`.
 - Added a test that rejects unscoped enums.
